@@ -37,14 +37,12 @@ translations of existing documentation and UI strings.
 
 To get started you will need to have installed the *Eclipse IDE* with the following extensions:
 
-* TMF Xtext
-
-	http://download.eclipse.org/modeling/tmf/xtext/updates/releases/
+* TMF Xtext - http://download.eclipse.org/modeling/tmf/xtext/updates/releases/
 
 Alternatively you may wish to install the *Eclipse IDE for Java and DSL Developers* which is
 available from:
 
-	https://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/marsr
+https://www.eclipse.org/downloads/packages/eclipse-ide-java-and-dsl-developers/marsr
 
 and contains everything you need to get started.
 
